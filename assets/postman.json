@@ -1,0 +1,103 @@
+
+{
+    "info": {
+        "name": "Occupation API",
+        "description": "Postman collection for Occupation CRUD endpoints",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+        "version": "1.0.0"
+    },
+    "item": [
+        {
+            "name": "Create Occupation",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n  \"Type\": \"Engineer\",\n  \"Name\": \"Software Developer\",\n  \"Person_id\": 1\n}"
+                },
+                "url": {
+                    "raw": "http://localhost:3000/api/occupation",
+                    "protocol": "http",
+                    "host": ["localhost"],
+                    "port": "3000",
+                    "path": ["api", "occupation"]
+                }
+            }
+        },
+        {
+            "name": "Update Occupation",
+            "request": {
+                "method": "PUT",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n  \"Type\": \"Manager\",\n  \"Name\": \"Project Manager\"\n}"
+                },
+                "url": {
+                    "raw": "http://localhost:3000/api/occupation/1",
+                    "protocol": "http",
+                    "host": ["localhost"],
+                    "port": "3000",
+                    "path": ["api", "occupation", "1"]
+                }
+            }
+        },
+        {
+            "name": "Delete Occupation",
+            "request": {
+                "method": "DELETE",
+                "url": {
+                    "raw": "http://localhost:3000/api/occupation/1",
+                    "protocol": "http",
+                    "host": ["localhost"],
+                    "port": "3000",
+                    "path": ["api", "occupation", "1"]
+                }
+            }
+        },
+        {
+            "name": "List Occupations",
+            "request": {
+                "method": "GET",
+                "url": {
+                    "raw": "http://localhost:3000/api/occupation?page=1&limit=10&search=&sortBy=Occupation_id&sortOrder=asc",
+                    "protocol": "http",
+                    "host": ["localhost"],
+                    "port": "3000",
+                    "path": ["api", "occupation"],
+                    "query": [
+                        { "key": "page", "value": "1" },
+                        { "key": "limit", "value": "10" },
+                        { "key": "search", "value": "" },
+                        { "key": "sortBy", "value": "Occupation_id" },
+                        { "key": "sortOrder", "value": "asc" }
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Get Single Occupation",
+            "request": {
+                "method": "GET",
+                "url": {
+                    "raw": "http://localhost:3000/api/occupation/1",
+                    "protocol": "http",
+                    "host": ["localhost"],
+                    "port": "3000",
+                    "path": ["api", "occupation", "1"]
+                }
+            }
+        }
+    ]
+}
