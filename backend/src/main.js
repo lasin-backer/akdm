@@ -21,6 +21,7 @@ app.get('/',
 app.use('/addresses', require('./modules/address/address.route'));
 app.use('/person', require('./modules/person/person.route'));
 app.use('/occupation', require('./modules/occupation/occupation.route'));
+app.use('/contacts', require('./modules/contacts/contact.route'));
 app.listen(PORT, async () => {
     await initDbConnection()
     console.log(`Server listening on port ${PORT}`);
